@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corgi World - โลกของน้องคอร์กี้</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">🐾 Corgi World</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#history">ประวัติ</a></li>
+                <li><a href="#facts">ลักษณะ & นิสัย</a></li>
+                <li><a href="#contact">ทักทายเรา</a></li>
+            </ul>
+        </nav>
+        <button id="theme-toggle" class="btn-theme">Dark Mode</button>
+    </header>
+
+    <main>
+        <section id="history" class="section hero">
+            <h1>รู้จักกับน้องหมาคอร์กี้ (Welsh Corgi)</h1>
+            <p class="subtitle">สุนัขขาสั้น ตูดกลม เคยเป็นสุนัขต้อนแกะในแคว้นเวลส์ และเป็นสุนัขทรงเลี้ยงสุดโปรดของราชวงศ์อังกฤษ</p>
+            <img src="dog.jpg.jxl" alt="สุนัขพันธุ์คอร์กี้" class="hero-img">
+            <div class="history-box">
+                <h3>ประวัติความเป็นมา</h3>
+                <p>คอร์กี้มีต้นกำเนิดในแคว้นเวลส์ สหราชอาณาจักร มานานนับพันปี ชื่อ "Corgi" มาจากภาษาเวลส์คำว่า <strong>cor</strong> (แคระ/เตี้ย) และ <strong>gi</strong> (สุนัข) แม้จะตัวเตี้ยขาสั้น แต่น้องถูกพัฒนาสายพันธุ์มาให้วิ่งเร็วและคล่องแคล่ว เพื่อใช้ต้อนวัวและแกะในทุ่งหญ้า แบ่งออกเป็น 2 สายพันธุ์หลักคือ <strong>Pembroke Welsh Corgi</strong> (ไม่มีหางหรือหางสั้น หูตั้งแหลม) และ <strong>Cardigan Welsh Corgi</strong> (มีหางยาว หูใหญ่และกลมกว่า)</p>
+            </div>
+        </section>
+
+        <section id="facts" class="section">
+            <h2>3 เรื่องน่ารู้เกี่ยวกับคอร์กี้</h2>
+            <div class="card-container">
+                <div class="card">
+                    <h3>🧠 ฉลาดและขี้เล่น</h3>
+                    <p>คอร์กี้ติดอันดับสุนัขที่ฉลาดที่สุดในโลก (อันดับ 11) เรียนรู้คำสั่งได้ไวมากและชอบมีส่วนร่วมกับคนในครอบครัว</p>
+                    <button class="btn-detail" onclick="toggleDetail('detail-1')">ดูเพิ่มเติม</button>
+                    <p id="detail-1" class="hidden-text">เพราะเดิมเป็นสุนัขทำงาน คอร์กี้จึงมีพลังงานเยอะ ชอบเล่นเกมและกิจกรรมกลางแจ้ง ถ้าไม่ได้ออกกำลังกายอาจมีอาการเบื่อหรือกัดแทะสิ่งของได้ครับ</p>
+                </div>
+                <div class="card">
+                    <h3>🍞 ขนร่วงเก่งมาก</h3>
+                    <p>ขนของคอร์กี้เป็นขนสองชั้น (Double Coat) นุ่มฟูและกันน้ำได้ แต่ก็จะผลัดขนตลอดปีโดยเฉพาะช่วงเปลี่ยนฤดู</p>
+                    <button class="btn-detail" onclick="toggleDetail('detail-2')">ดูเพิ่มเติม</button>
+                    <p id="detail-2" class="hidden-text">เจ้าของคอร์กี้ควรแปรงขนให้น้องเป็นประจำสัปดาห์ละ 2-3 ครั้ง เพื่อช่วยลดขนร่วงตามบ้านและทำให้ขนของน้องเงางามครับ</p>
+                </div>
+                <div class="card">
+                    <h3>🩺 ต้องระวังเรื่องหลังและน้ำหนัก</h3>
+                    <p>ด้วยลำตัวที่ยาวแต่ขาสั้น น้องคอร์กี้จึงมีความเสี่ยงเรื่องโรคหมอนรองกระดูกและข้อต่อหากน้ำหนักตัวมากเกินไป</p>
+                    <button class="btn-detail" onclick="toggleDetail('detail-3')">ดูเพิ่มเติม</button>
+                    <p id="detail-3" class="hidden-text">ควรควบคุมปริมาณอาหาร ไม่ให้ขนมเยอะเกินไป และหลีกเลี่ยงให้น้องกระโดดขึ้นลงจากที่สูงบ่อยๆ เพื่อถนอมกระดูกสันหลังครับ</p>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="contact" class="section">
+            <h2>หลงรักคอร์กี้เหมือนกันไหม?</h2>
+            <p>มาแชร์เรื่องราวหรือส่งคำทักทายเกี่ยวกับน้องคอร์กี้ของคุณได้เลย</p>
+            <form id="contact-form" class="contact-form">
+                <input type="text" id="username" placeholder="ชื่อของคุณ" required>
+                <textarea id="message" rows="4" placeholder="เล่าความน่ารักของคอร์กี้ หรือสิ่งที่ชอบเกี่ยวกับน้อง..." required></textarea>
+                <button type="submit" class="btn-submit">ส่งข้อความ</button>
+            </form>
+            <p id="form-feedback" class="feedback"></p>
+        </section>
+    </main>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Mali:wght@400;600;700&display=swap" rel="stylesheet">
+
